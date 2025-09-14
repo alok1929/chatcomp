@@ -144,7 +144,8 @@ This is an experimental framework for analyzing how different AI models approach
 - ❓ **Bias Detection**: Need algorithms to identify systematic biases in recommendations
 - ❓ **Prompt Engineering**: Could use more sophisticated prompt variations
 - ❓ **Data Processing**: Better parsing and structuring of model responses
-- ❓ **Documentation**: More detailed setup instructions and troubleshooting
+- ❓ **Takes too long**: Faster model responses (as of now takes too long)
+
 
 ### Areas Where I Need Help
 1. **Data Science Expertise**: Statistical analysis of ranking consistency

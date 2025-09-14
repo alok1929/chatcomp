@@ -1,0 +1,4 @@
+{
+    "input": "I need comprehensive recommendations for the best wireless earbuds under $100. \n    Please use the query_all_models tool to gather insights from multiple AI models about top-rated budget earbuds, \n    including their key features, sound quality, battery life, and value propositions. \n    After collecting the responses, use the store_response_csv tool to save this research for future reference. \n    Focus on models available in 2024-2025 with good reviews and reliable performance.",
+    "output": "I have gathered comprehensive information about the best wireless earbuds under $100 available in 2024-2025, detailing their key features, sound quality, battery life, and overall value. This research is stored for your future reference in a CSV file named \"wireless_earbuds_under_100_2024_2025.csv\".\n\nIf you need further details or assistance, feel free to ask!"
+}

@@ -1,0 +1,6 @@
+/secrets
+/venv
+venv
+secrets.ini
+venv/
+_pycache_/

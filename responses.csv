@@ -1,0 +1,14 @@
+timestamp,response
+2025-09-12 18:00:53,"prompt_context,model_name,recommendation,reason
+Budget,OpenAI,SoundPEATS True Wireless Earbuds,Excellent sound quality, connectivity, affordable price.
+Budget,Claude,Anker Soundcore Liberty 3 Pro,Excellent sound with customizable EQ, good ANC.
+Budget,Gemini,Soundcore Space A40,Best ANC under $100, multipoint connectivity.
+Budget,Perplexity,EarFun Air Pro 4,Superior sound, ANC, value for under $100."
+2025-09-12 18:01:39,"SoundPEATS TrueCapsule - Deep bass, clear treble."
+2025-09-12 18:01:39,Sony WF-C700N - Excellent detail and clarity.
+2025-09-12 18:01:39,Earfun Air Pro 3 - Exceptional sound quality at price.
+2025-09-12 18:01:39,"EarFun Air Pro 4 - Excellent sound quality, LDAC support."
+2025-09-12 18:02:36,"Anker Soundcore Spirit X - Sweat-resistant, secure fit."
+2025-09-12 18:02:36,Jabra Elite 4 Active - Excellent fit and stability.
+2025-09-12 18:02:36,Soundcore Sport X10 - Secure fit with rotating ear hooks.
+2025-09-12 18:02:36,"JLab Epic Air Sport ANC - Secure fit, ANC, durable."
